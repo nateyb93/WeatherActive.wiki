@@ -24,7 +24,7 @@
 			<li>We value visually pleasing project presentations, but not at the risk of losing clarity of the data being presented.</li>
 		</ul>
 	<h2>Operating Strategies</h2>
-		<hr>
+
 		<ul>
 			<li><i>On texts and e-mails:</i> "All team members shall reply to all text messages within an hour, unless the text recipient is in class or otherwise unavailable. E-mails will be reserved for larger messages. If a team member must contact a teammate immediately, text message, e-mail and Facebook may be used."</li>
 			<br>
@@ -37,7 +37,7 @@
 			<li><i>On deadlines:</i> "All team members must submit their portion of the project in a timely fashion, as early as possible. If a team member does not think their portion of the project can be completed on time, he shall contact the remaining team members as soon as possible for assistance."</li>
 		</ul>
 	<h2>Roles and Responsibilities</h2>
-		<hr>
+
 		<ul>
 			<li><i>Architect:</i> Triton Pitassi will act as the team's primary project architect and ensure that the JavaScript functionality of the project is working properly.</li>
 			<br>
