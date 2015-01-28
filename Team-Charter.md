@@ -38,11 +38,11 @@
 ## Protocols
 
 
-The Intervention Procotol
+### The Intervention Procotol
 
 If a team member is habitually late to/absent from team meetings, fails to submit work on time or submits sub-standard work, the teams shall: 
-* Step one: A meeting shall be held between the affected team members. All team members shall use respectful language towards one another and attempt to understand why the problems are occuring. If able/needed, other team members shall assist the problematic team member to the best of their ability. If the problematic team member assures the others that the problem will be fixed, the situation shall be considered resolved.
+* **Step one**: A meeting shall be held between the affected team members. All team members shall use respectful language towards one another and attempt to understand why the problems are occuring. If able/needed, other team members shall assist the problematic team member to the best of their ability. If the problematic team member assures the others that the problem will be fixed, the situation shall be considered resolved.
 However, if the problem persists and the problematic team member will not accept help, the team shall proceed to:
 
-* Step two: The team shall request a meeting with Dr. Crenshaw to discuss the recurring problems and find a solution.
+* **Step two**: The team shall request a meeting with Dr. Crenshaw to discuss the recurring problems and find a solution.
 
