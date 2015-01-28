@@ -1,14 +1,18 @@
+<!DOCTYPE html>
 <html>
 	<head>
 		<title>Team Charter</title>
 	</head>
 	<body>
 	<h1>Daniel Jones, Nathan  Brown & Triton Pitassi Team Charter</h1>
+
 	<h2>Mission</h2>
+
 		<ul>
 			<li>"We love clean code and clear data."</li>
 		</ul>
 	<h2>Values</h2>
+
 		<ul>
 			<li>We value code that not only performs its desired functionality, but is easy to read and consistant. Our code must adhere to the team's Coding Standards document. Coding standards used by the team include:	
 			<ul>
@@ -46,7 +50,7 @@
 			<li><i>Design Manager:</i> Daniel Jones will act as the team's primary project interface designer and will be resposible to create the project's HTML and CSS.</li>
 		</ul>
 	<h2>Protocols</h2>
-	<hr>
+
 	<h3>The Intervention Procotol</h3>
 		<p>If a team member is habitually late to/absent from team meetings, fails to submit work on time or submits sub-standard work, the teams shall:
 		<ul>
