@@ -5,7 +5,7 @@
 	</head>
 	<body>
 	<h1>Daniel Jones, Nathan  Brown & Triton Pitassi Team Charter</h1>
-	<hr>
+	
 	<h2>Mission</h2>
 	<hr>
 		<ul>
