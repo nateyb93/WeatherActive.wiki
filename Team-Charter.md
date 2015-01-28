@@ -4,14 +4,11 @@
 	</head>
 	<body>
 	<h1>Daniel Jones, Nathan  Brown & Triton Pitassi Team Charter</h1>
-	<hr>
 	<h2>Mission</h2>
-	<hr>
 		<ul>
 			<li>"We love clean code and clear data."</li>
 		</ul>
 	<h2>Values</h2>
-		<hr>
 		<ul>
 			<li>We value code that not only performs its desired functionality, but is easy to read and consistant. Our code must adhere to the team's Coding Standards document. Coding standards used by the team include:	
 			<ul>
