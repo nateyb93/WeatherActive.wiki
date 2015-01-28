@@ -1,12 +1,12 @@
 
-Daniel Jones, Nathan Brown & Triton Pitassi Team Charter
+# Daniel Jones, Nathan Brown & Triton Pitassi Team Charter
 
 
-Mission
+## Mission
 
-•"We love clean code and clear data."
+* We love clean code and clear data."
 
-Values
+## Values
 
 
 * We value code that not only performs its desired functionality, but is easy to read and consistant. Our code must adhere to the team's Coding Standards document. Coding standards used by the team include: ◦Function and variable names shall be named using camelCase.
@@ -19,27 +19,27 @@ Values
 
 * We value visually pleasing project presentations, but not at the risk of losing clarity of the data being presented.
 
-Operating Strategies
+## Operating Strategies
 
-* On texts and e-mails: "All team members shall reply to all text messages within an hour, unless the text recipient is in class or otherwise unavailable. E-mails will be reserved for larger messages. If a team member must contact a teammate immediately, text message, e-mail and Facebook may be used."
+* **On texts and e-mails**: "All team members shall reply to all text messages within an hour, unless the text recipient is in class or otherwise unavailable. E-mails will be reserved for larger messages. If a team member must contact a teammate immediately, text message, e-mail and Facebook may be used."
 
-* On meetings: "Team meetings shall be called when a subject cannot be adequately discussed over e-mail. The team member who called the meeting must send a meeting agenda to the remaining team members no later than the night before the meeting. If a team member must be late to a meeting or absent, he shall contact the remaining team members as soon as possible. The absent team member shall receive a copy of what was discussed at the meeting. Actions to be taken regarding habitual absenteeism will be discussed in The Intervention Protocol."
+* **On meetings**: "Team meetings shall be called when a subject cannot be adequately discussed over e-mail. The team member who called the meeting must send a meeting agenda to the remaining team members no later than the night before the meeting. If a team member must be late to a meeting or absent, he shall contact the remaining team members as soon as possible. The absent team member shall receive a copy of what was discussed at the meeting. Actions to be taken regarding habitual absenteeism will be discussed in The Intervention Protocol."
 
-* On grades: "All team members must work to achieve an A on all graded deliverables."
+* **On grades**: "All team members must work to achieve an A on all graded deliverables."
 
-* On version control: "All team members must use the team GitHub repository for editing their portion of the project."
+* **On version control**: "All team members must use the team GitHub repository for editing their portion of the project."
 
-* On deadlines: "All team members must submit their portion of the project in a timely fashion, as early as possible. If a team member does not think their portion of the project can be completed on time, he shall contact the remaining team members as soon as possible for assistance."
+* **On deadlines**: "All team members must submit their portion of the project in a timely fashion, as early as possible. If a team member does not think their portion of the project can be completed on time, he shall contact the remaining team members as soon as possible for assistance."
 
-Roles and Responsibilities
+## Roles and Responsibilities
 
-* Architect: Triton Pitassi will act as the team's primary project architect and ensure that the JavaScript functionality of the project is working properly.
+* **Architect:** Triton Pitassi will act as the team's primary project architect and ensure that the JavaScript functionality of the project is working properly.
 
-* Data Manager/Version Control Monitor: Nathan Brown will act as the team's primary database manager and will ensure the master branch of the team's GitHub repository only contains code that is ready for use.
+* **Data Manager/Version Control Monitor**: Nathan Brown will act as the team's primary database manager and will ensure the master branch of the team's GitHub repository only contains code that is ready for use.
 
-* Design Manager: Daniel Jones will act as the team's primary project interface designer and will be resposible to create the project's HTML and CSS.
+* **Design Manager**: Daniel Jones will act as the team's primary project interface designer and will be resposible to create the project's HTML and CSS.
 
-Protocols
+## Protocols
 
 
 The Intervention Procotol
