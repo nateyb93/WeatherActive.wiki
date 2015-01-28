@@ -1,7 +1,3 @@
-
-# Daniel Jones, Nathan Brown & Triton Pitassi Team Charter
-
-
 ## Mission
 
 * We love clean code and clear data."
