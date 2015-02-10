@@ -14,15 +14,17 @@
 
 **Author:** Triton Pitassi
 
-**Name:** 
+**Name:** Pick and show the date
 
-**Purpose:**
+**Purpose:** When successful, this test demonstrates that the user can choose a date and that the text box shows the chosen date. 
 
 **Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
-**Steps:**
+**Steps:** 
 
-**Postcondition:**
+1. 
+
+**Postcondition:** The text box is populated with the date chosen by the user. 
 
 **Test Case Number:** Z-0-01
 
