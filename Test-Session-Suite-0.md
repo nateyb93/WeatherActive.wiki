@@ -22,21 +22,27 @@
 
 **Steps:** 
 
-1. 
+1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. A calendar-picker button should be next to it on the right. 
+2. Click the calendar-picker button. A small calendar should be displayed.
+3. Click any date on the calendar.
+4. The date should show up in the text box to the left of the calendar-picker button.
 
-**Postcondition:** The text box is populated with the date chosen by the user. 
+**Postcondition:** The text box is populated with the date chosen by the user. Affirm that this is the date that the user picked.     
+
+----------------------------------------------------------------------------
 
 **Test Case Number:** Z-0-01
 
 **Author:** Triton Pitassi
 
-**Name:** 
+**Name:** Get one days basic data
 
-**Purpose:**
+**Purpose:** When successful, this test demonstrates that the user can get data for the given date. 
 
 **Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps:**
 
-**Postcondition:**
+1. 
 
+**Postcondition:**
