@@ -43,6 +43,14 @@
 
 **Steps:**
 
-1. 
+1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. A calendar-picker button should be next to it on the right. To the right of that there should be a "submit" button. 
+2. Click the calendar-picker button. A small calendar should be displayed.
+3. Click find and click February 8, 2015 on the calendar.
+4. The date should show up in the text box to the left of the calendar-picker button.
+5. Click the "submit" button. the area below the text box should be populated with data for the date picked:
 
-**Postcondition:**
+* Max Temp: 57
+* Min Temp: 46
+* Precipitation: 0.09 in
+
+**Postcondition:** The browser displays the basic data for February 8, 2015. Affirm that the data is correct and that it appears below the text box on the page. 
