@@ -1,0 +1,26 @@
+**Product Name:** 
+
+**Team Members:** Nathan Brown, Daniel Jones, Triton Pitassi
+
+## Setup Information
+
+1.  Visit the github repository for the project: [https://github.com/nateyb93/SoftEngPlaceolder](https://github.com/nateyb93/SoftEngPlaceolder)
+2. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
+3. Unzip the file, FILENAME downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
+
+## Tests
+
+**Test Case Number:** Z-0-00
+
+**Author:** 
+
+**Name:** 
+
+**Purpose:**
+
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+
+**Steps:**
+
+**Postcondition:**
+
