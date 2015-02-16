@@ -4,9 +4,9 @@
 
 ## Setup Information
 
-1.  Visit the github repository for the project: [https://github.com/nateyb93/SoftEngPlaceolder](https://github.com/nateyb93/SoftEngPlaceolder)
+1.  Visit the github repository for the project: [https://github.com/nateyb93/WeatherActive](https://github.com/nateyb93/WeatherActive)
 2. Click on the button marked "Download zip" located in the bottom right corner of the repository page.
-3. Unzip the file, 'weatherandsunset-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
+3. Unzip the file, 'WeatherActive-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
 
 ## Tests
 
@@ -22,7 +22,8 @@
 
 **Steps:**
 
-1. Open the file ~/public/index.html in any browser. The current conditions should be displayed.
+1. Open the file ~/index.html in any browser.
+2. Click the Conditions button
 
 * Current City
 * Image of weather conditions
@@ -44,7 +45,7 @@
 
 **Steps:** 
 
-1. Open the file index.html in the Google Chrome Browser.
+1. Open the file ~/index.html in any web browser.
 2. Click the Forecast button
 
 **Postcondition:** The web page elements are populated with forecast information for the next day
