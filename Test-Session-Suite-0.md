@@ -36,19 +36,22 @@
 
 **Author:** Triton Pitassi
 
-**Name:** Pick and show the date
+**Name:** Get the forecast for Portland
 
-**Purpose:** When successful, this test demonstrates that the user can choose a date and that the text box shows the chosen date. 
+**Purpose:** When successful, this test demonstrates that the application makes a successful API call and populates the elements on the webpage with information about the forecast. 
 
-**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+**Precondition:** The computer is turned on and has an active connection to a network.
 
 **Steps:** 
 
-1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. 
-2. Click the text box. A small calendar should be displayed below the text box.
-3. Click any date on the calendar.
-4. The date should show up in the original text box.
+1. Open the file index.html in the Google Chrome Browser.
+2. Click the Forecast button
 
-**Postcondition:** The text box is populated with the date chosen by the user. Affirm that this is the date that the user picked.     
+**Postcondition:** The web page elements are populated with forecast information for the next day
+* Location
+* Weather Image
+* Conditions text
+* Hi temperature
+* Lo temperature
 
 ----------------------------------------------------------------------------
