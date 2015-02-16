@@ -10,7 +10,7 @@
 
 ## Tests
 
-**Test Case Number:** Z-0-01
+**Test Case Number:** Z-0-00
 
 **Author:** Nathan Brown
 
@@ -32,11 +32,11 @@
 **Postcondition:** The browser displays the basic data for the current time and location
 
 
-**Test Case Number:** Z-0-00
+**Test Case Number:** Z-0-01
 
-**Author:** Triton Pitassi
+**Author:** Nathan Brown
 
-**Name:** Get the forecast for Portland
+**Name:** Get one day's forecast data for Portland
 
 **Purpose:** When successful, this test demonstrates that the application makes a successful API call and populates the elements on the webpage with information about the forecast. 
 
