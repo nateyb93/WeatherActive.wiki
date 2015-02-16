@@ -22,10 +22,10 @@
 
 **Steps:** 
 
-1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. A calendar-picker button should be next to it on the right. 
-2. Click the calendar-picker button. A small calendar should be displayed.
+1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. 
+2. Click the text box. A small calendar should be displayed below the text box.
 3. Click any date on the calendar.
-4. The date should show up in the text box to the left of the calendar-picker button.
+4. The date should show up in the original text box.
 
 **Postcondition:** The text box is populated with the date chosen by the user. Affirm that this is the date that the user picked.     
 
@@ -44,8 +44,8 @@
 **Steps:**
 
 1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. A calendar-picker button should be next to it on the right. To the right of that there should be a "submit" button. 
-2. Click the calendar-picker button. A small calendar should be displayed.
-3. Click find and click February 8, 2015 on the calendar.
+2. Click the text box. A small calendar should be displayed below the text box.
+3. Find and click February 8, 2015 on the calendar.
 4. The date should show up in the text box to the left of the calendar-picker button.
 5. Click the "submit" button. the area below the text box should be populated with data for the date picked:
 
