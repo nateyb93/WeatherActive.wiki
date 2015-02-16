@@ -1,4 +1,4 @@
-**Product Name:** ForSet
+**Product Name:** WeatherActive
 
 **Team Members:** Nathan Brown, Daniel Jones, Triton Pitassi
 
