@@ -35,7 +35,7 @@
 
 **Test Case Number:** Z-0-01
 
-**Author:** Nathan Brown
+**Author:** Triton Pitassi
 
 **Name:** Get one day's forecast data for Portland
 
