@@ -25,12 +25,12 @@
 1. Open the file ~/index.html in any browser.
 2. Click the Conditions button
 
+**Postcondition:** The browser displays the basic data for the current time and location
+
 * Current City
 * Image of weather conditions
 * Text description of weather conditions
 * Current temperature (displayed twice as a placeholder for data)
-
-**Postcondition:** The browser displays the basic data for the current time and location
 
 
 **Test Case Number:** Z-0-01
