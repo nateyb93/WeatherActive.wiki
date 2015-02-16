@@ -35,22 +35,19 @@
 
 **Author:** Triton Pitassi
 
-**Name:** Get one days basic data
+**Name:** Get the current weather conditions for this location
 
-**Purpose:** When successful, this test demonstrates that the user can get data for the given date. 
+**Purpose:** When successful, this test demonstrates that the user can get data for the current time and location
 
-**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+**Precondition:** The computer is turned on and has an active connection to a network.
 
 **Steps:**
 
-1. Open the file ~/public/index.html in the Google Chrome Browser. A text box should be shown near the top-center of the page. A calendar-picker button should be next to it on the right. To the right of that there should be a "submit" button. 
-2. Click the text box. A small calendar should be displayed below the text box.
-3. Find and click February 8, 2015 on the calendar.
-4. The date should show up in the text box to the left of the calendar-picker button.
-5. Click the "submit" button. the area below the text box should be populated with data for the date picked:
+1. Open the file ~/public/index.html in any browser. The current conditions should be displayed.
 
-* Max Temp: 57
-* Min Temp: 46
-* Precipitation: 0.09 in
+* Current City
+* Image of weather conditions
+* Text description of weather conditions
+* Current temperature (displayed twice as a placeholder for data)
 
-**Postcondition:** The browser displays the basic data for February 8, 2015. Affirm that the data is correct and that it appears below the text box on the page. 
+**Postcondition:** The browser displays the basic data for the current time and location.
