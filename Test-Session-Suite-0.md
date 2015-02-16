@@ -1,4 +1,4 @@
-**Product Name:** The Weather and Sunsets
+**Product Name:** ForSet
 
 **Team Members:** Nathan Brown, Daniel Jones, Triton Pitassi
 
