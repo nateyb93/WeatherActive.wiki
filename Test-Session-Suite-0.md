@@ -10,6 +10,28 @@
 
 ## Tests
 
+**Test Case Number:** Z-0-01
+
+**Author:** Nathan Brown
+
+**Name:** Get the current weather conditions for this location
+
+**Purpose:** When successful, this test demonstrates that the user can get data for the current time and location
+
+**Precondition:** The computer is turned on and has an active connection to a network.
+
+**Steps:**
+
+1. Open the file ~/public/index.html in any browser. The current conditions should be displayed.
+
+* Current City
+* Image of weather conditions
+* Text description of weather conditions
+* Current temperature (displayed twice as a placeholder for data)
+
+**Postcondition:** The browser displays the basic data for the current time and location
+
+
 **Test Case Number:** Z-0-00
 
 **Author:** Triton Pitassi
@@ -30,24 +52,3 @@
 **Postcondition:** The text box is populated with the date chosen by the user. Affirm that this is the date that the user picked.     
 
 ----------------------------------------------------------------------------
-
-**Test Case Number:** Z-0-01
-
-**Author:** Triton Pitassi
-
-**Name:** Get the current weather conditions for this location
-
-**Purpose:** When successful, this test demonstrates that the user can get data for the current time and location
-
-**Precondition:** The computer is turned on and has an active connection to a network.
-
-**Steps:**
-
-1. Open the file ~/public/index.html in any browser. The current conditions should be displayed.
-
-* Current City
-* Image of weather conditions
-* Text description of weather conditions
-* Current temperature (displayed twice as a placeholder for data)
-
-**Postcondition:** The browser displays the basic data for the current time and location.
