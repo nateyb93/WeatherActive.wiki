@@ -10,7 +10,7 @@
 
 ## Tests
 
-**Test Case Number:** Z-0-00
+**Test Case Number:** F-0-00
 
 **Author:** Nathan Brown
 
@@ -33,7 +33,7 @@
 * Current temperature (displayed twice as a placeholder for data)
 
 
-**Test Case Number:** Z-0-01
+**Test Case Number:** F-0-01
 
 **Author:** Triton Pitassi
 
