@@ -26,6 +26,7 @@
 
 **Postcondition:**  During the expected time of the test session, the background color should be a light shade of yellow-orange representative of mid afternoon
 
+<br/>
 
 **Test Case Number:** F-2-01
 
