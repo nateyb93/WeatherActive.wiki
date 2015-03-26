@@ -25,3 +25,23 @@
 1. Open the file ~/index.html in any Internet browser.
 
 **Postcondition:**  During the expected time of the test session, the background color should be a light shade of yellow-orange representative of mid afternoon
+
+
+**Test Case Number:** F-2-01
+
+**Author:** Nathan Brown
+
+**Name:** Get the forecast for a zipcode
+
+**Purpose:** When successful, the page will set the forecast based on any valid zip code within the U.S
+
+**Precondition:** The computer is turned on and has an active connection to a network.
+
+**Steps:**
+**PLEASE DO NOT CLICK THE FORECAST BUTTON MORE THAN ONCE. DEVELOPERS ARE LIMITED TO 10 API CALLS PER MINUTE USING THE WUNDERGROUND API. IT ONLY TAKES ONE CLICK TO DISPLAY THE DATA.**
+
+1. Open the file ~/index.html in any Internet browser.
+2. Type a 5-digit zip code into the box next to the button labeled "Forecast"
+3. Press the forecast button ONCE.
+
+**Postcondition:**  The forecast will populate the screen based on the location selected
