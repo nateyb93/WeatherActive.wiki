@@ -38,9 +38,9 @@
 
 **Precondition:** The computer is turned on and has an active connection to a network.
 
-**Steps:**
-1. Open the file ~/index.html in any Internet browser.
-2. Type a 5-digit zip code into the box next to the button labeled "Forecast"
-3. Press the forecast button.
+**Steps:**<br/>
+1. Open the file ~/index.html in any Internet browser.<br/>
+2. Type a 5-digit zip code into the box next to the button labeled "Forecast"<br/>
+3. Press the forecast button.<br/>
 
 **Postcondition:**  The forecast will populate the screen based on the location selected
