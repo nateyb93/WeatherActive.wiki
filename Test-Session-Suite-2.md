@@ -39,10 +39,8 @@
 **Precondition:** The computer is turned on and has an active connection to a network.
 
 **Steps:**
-**PLEASE DO NOT CLICK THE FORECAST BUTTON MORE THAN ONCE. DEVELOPERS ARE LIMITED TO 10 API CALLS PER MINUTE USING THE WUNDERGROUND API. IT ONLY TAKES ONE CLICK TO DISPLAY THE DATA.**
-
 1. Open the file ~/index.html in any Internet browser.
 2. Type a 5-digit zip code into the box next to the button labeled "Forecast"
-3. Press the forecast button ONCE.
+3. Press the forecast button.
 
 **Postcondition:**  The forecast will populate the screen based on the location selected
