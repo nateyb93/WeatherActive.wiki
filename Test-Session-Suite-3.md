@@ -4,7 +4,7 @@
 
 ## Setup Information
 
-1. Using Google Chrome, navigate to https://nateyb93.github.io/WeatherActive (this is CASE SENSITIVE; the 'W' and the 'A' must be capitalized as shown.
+1. Using Google Chrome, navigate to https://nateyb93.github.io/WeatherActive (this is CASE SENSITIVE; the 'W' and the 'A' must be capitalized as shown).
 
 ## Tests
 
