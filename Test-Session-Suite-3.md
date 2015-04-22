@@ -42,7 +42,7 @@
 
 **Postcondition:**  Detailed weather information is displayed in the bottom right panel.
 
-
+<br/>
 **Test Case Number:** F-3-02
 
 **Author:** Nathan Brown
