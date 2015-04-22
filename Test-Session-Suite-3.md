@@ -4,43 +4,58 @@
 
 ## Setup Information
 
-1. Visit the github repository for the project: [https://github.com/nateyb93/WeatherActive](https://github.com/nateyb93/WeatherActive)
-2. Click on the button marked "Download ZIP" located in the bottom right corner of the repository page.
-3. Unzip the file, "WeatherActive-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this rest suite, the chosen location shall be referred to as ~.
+1. Using Google Chrome, navigate to https://nateyb93.github.io/WeatherActive (this is CASE SENSITIVE; the 'W' and the 'A' must be capitalized as shown.
 
 ## Tests
 
-**Test Case Number:** F-2-00
+**Test Case Number:** F-3-00
 
 **Author:** Nathan Brown
 
-**Name:** Display background color for the page
+**Name:** Display forecast upon clicking the map
 
-**Purpose:** When successful, the page will set the background color based on the time of day.
+**Purpose:** When successful, the page will display the forecast for a location selected upon a map click
 
 **Precondition:** The computer is turned on and has an active connection to a network.
 
 **Steps:**
 
-1. Open the file ~/index.html in any Internet browser.
+1. Click anywhere on the map.
 
-**Postcondition:**  During the expected time of the test session, the background color should be a light shade of yellow-orange representative of mid afternoon
+**Postcondition:** 7 days of forecast data should appear below the map, beginning with the current day.
 
 <br/>
 
-**Test Case Number:** F-2-01
+**Test Case Number:** F-3-01
 
 **Author:** Nathan Brown
 
-**Name:** Get the forecast for a zipcode
+**Name:** Display detailed weather information
 
-**Purpose:** When successful, the page will set the forecast based on any valid zip code within the U.S
+**Purpose:** When successful, the page display more detailed weather information in the bottom-right of the screen.
 
 **Precondition:** The computer is turned on and has an active connection to a network.
 
 **Steps:**<br/>
-1. Open the file ~/index.html in any Internet browser.<br/>
-2. Type a 5-digit zip code into the box next to the button labeled "Forecast"<br/>
-3. Press the forecast button.<br/>
+1. Click anywhere on the map to retrieve a forecast. You can use the forecast from the previous test case.
+2. Click on one of the forecast days. Detailed information about the forecast for that day should appear in the bottom-right of the screen.
 
-**Postcondition:**  The forecast will populate the screen based on the location selected
+**Postcondition:**  Detailed weather information is displayed in the bottom right panel.
+
+
+**Test Case Number:** F-3-02
+
+**Author:** Nathan Brown
+
+**Name:** Display weather history information
+
+**Purpose:** When successful, weather history information will be displayed for the date selected
+
+**Precondition:** The computer is turned on and has an active connection to a network.
+
+**Steps:**<br/>
+1. Navigate to the page provided in setup. If you're already there from the previous test cases, great!
+2. Enter a date into the date selection form in the top right panel on the page.
+3. Click 'go' next to the date selection form.
+
+**Postcondition:**  Weather history information should be displayed for the date selected in the top right panel on the page.
